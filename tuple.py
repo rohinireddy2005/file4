@@ -1,0 +1,13 @@
+#program on to create tuples and concate tuples and printing concated tupe
+person1=("rohini",19,"guntur","vvit")
+person2=("varshi",20,"vijayawada","vrsidhartha")
+person3=("kushi",18,"ongole","rise")
+person4=("pavani",20,"vizag","andhra university")
+concat1=(person1+person2)
+concat2=(person3+person4)
+print(type(concat1))
+print(concat1)
+print(concat2)
+concat=(concat2+concat1)
+print(len(concat))
+print(concat)

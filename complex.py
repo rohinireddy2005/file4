@@ -1,0 +1,10 @@
+#program on multilying and adding complex numbers
+a=complex(input("enter a number"))
+b=complex(input("enter b value"))
+print(a)
+print(b)
+print(a,b)
+print(a+b)
+print(a*b)
+print(complex(a.real+b.imag))
+print(a.imag+b.imag)

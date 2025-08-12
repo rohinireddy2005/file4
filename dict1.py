@@ -1,0 +1,9 @@
+car={"branch":"ford","model":"mustang","year":1964,"colours":["red","white","bue"]}
+print(car)
+car.update({"type":"petrol"})
+print(car)
+car["seater"]=7
+print(car)
+print(type(car))
+print(len(car))
+print(car["colours"])

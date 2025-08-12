@@ -1,0 +1,6 @@
+hello python programming
+counting noof characters words lines in file
+python is popular language in programming
+30-11-2024
+saturday
+pp lab
